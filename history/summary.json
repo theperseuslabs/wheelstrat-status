@@ -31,8 +31,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
     "time": 231,
-    "timeDay": 170,
-    "timeWeek": 193,
+    "timeDay": 173,
+    "timeWeek": 194,
     "timeMonth": 225,
     "timeYear": 231,
     "dailyMinutesDown": {
@@ -51,7 +51,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
     "time": 357,
-    "timeDay": 271,
+    "timeDay": 270,
     "timeWeek": 316,
     "timeMonth": 351,
     "timeYear": 357,
@@ -71,8 +71,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
     "time": 338,
-    "timeDay": 219,
-    "timeWeek": 232,
+    "timeDay": 216,
+    "timeWeek": 231,
     "timeMonth": 264,
     "timeYear": 338,
     "dailyMinutesDown": {
@@ -86,18 +86,17 @@
     "slug": "mcp-server",
     "status": "up",
     "uptime": "99.96%",
-    "uptimeDay": "99.67%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
     "time": 391,
-    "timeDay": 270,
-    "timeWeek": 312,
+    "timeDay": 269,
+    "timeWeek": 311,
     "timeMonth": 368,
     "timeYear": 391,
     "dailyMinutesDown": {
-      "2026-10-17": 37,
-      "2026-12-08": 5
+      "2026-10-17": 37
     }
   }
 ]
