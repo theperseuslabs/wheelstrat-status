@@ -6,9 +6,9 @@
     "slug": "website",
     "status": "up",
     "uptime": "99.96%",
-    "uptimeDay": "99.53%",
-    "uptimeWeek": "99.93%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
     "time": 435,
     "timeDay": 354,
@@ -16,8 +16,7 @@
     "timeMonth": 394,
     "timeYear": 435,
     "dailyMinutesDown": {
-      "2026-10-17": 43,
-      "2026-12-20": 7
+      "2026-10-17": 43
     }
   },
   {
