@@ -4,19 +4,20 @@
     "url": "https://wheelstrategyoptions.com",
     "icon": "https://icons.duckduckgo.com/ip3/wheelstrategyoptions.com.ico",
     "slug": "website",
-    "status": "up",
+    "status": "down",
     "uptime": "99.96%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.63%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.96%",
     "time": 435,
-    "timeDay": 350,
-    "timeWeek": 442,
+    "timeDay": 352,
+    "timeWeek": 443,
     "timeMonth": 394,
     "timeYear": 435,
     "dailyMinutesDown": {
-      "2026-10-17": 43
+      "2026-10-17": 43,
+      "2026-12-20": 5
     }
   },
   {
@@ -31,9 +32,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
     "time": 230,
-    "timeDay": 179,
+    "timeDay": 176,
     "timeWeek": 239,
-    "timeMonth": 211,
+    "timeMonth": 210,
     "timeYear": 230,
     "dailyMinutesDown": {
       "2026-10-17": 42
@@ -51,7 +52,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
     "time": 355,
-    "timeDay": 277,
+    "timeDay": 275,
     "timeWeek": 371,
     "timeMonth": 335,
     "timeYear": 355,
@@ -71,7 +72,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
     "time": 330,
-    "timeDay": 197,
+    "timeDay": 194,
     "timeWeek": 318,
     "timeMonth": 260,
     "timeYear": 330,
@@ -91,8 +92,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
     "time": 391,
-    "timeDay": 279,
-    "timeWeek": 404,
+    "timeDay": 277,
+    "timeWeek": 405,
     "timeMonth": 358,
     "timeYear": 391,
     "dailyMinutesDown": {
