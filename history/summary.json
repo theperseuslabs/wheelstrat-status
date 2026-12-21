@@ -11,7 +11,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
     "time": 434,
-    "timeDay": 357,
+    "timeDay": 359,
     "timeWeek": 445,
     "timeMonth": 394,
     "timeYear": 434,
@@ -30,11 +30,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
-    "time": 229,
-    "timeDay": 170,
-    "timeWeek": 237,
+    "time": 230,
+    "timeDay": 176,
+    "timeWeek": 238,
     "timeMonth": 209,
-    "timeYear": 229,
+    "timeYear": 230,
     "dailyMinutesDown": {
       "2026-10-17": 42
     }
@@ -44,10 +44,10 @@
     "url": "https://go.wheelstrategyoptions.com/wheelstrat/availableFilters",
     "icon": "https://icons.duckduckgo.com/ip3/go.wheelstrategyoptions.com.ico",
     "slug": "screener-api",
-    "status": "up",
+    "status": "down",
     "uptime": "99.96%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.93%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
     "time": 354,
@@ -56,7 +56,8 @@
     "timeMonth": 334,
     "timeYear": 354,
     "dailyMinutesDown": {
-      "2026-10-17": 41
+      "2026-10-17": 41,
+      "2026-12-21": 1
     }
   },
   {
@@ -64,19 +65,20 @@
     "url": "https://go.wheelstrategyoptions.com/wheelstrat/topStocksByIvr",
     "icon": "https://icons.duckduckgo.com/ip3/go.wheelstrategyoptions.com.ico",
     "slug": "options-data",
-    "status": "up",
+    "status": "down",
     "uptime": "99.96%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.93%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
     "time": 329,
-    "timeDay": 191,
-    "timeWeek": 293,
+    "timeDay": 190,
+    "timeWeek": 290,
     "timeMonth": 259,
     "timeYear": 329,
     "dailyMinutesDown": {
-      "2026-10-17": 40
+      "2026-10-17": 40,
+      "2026-12-21": 1
     }
   },
   {
@@ -84,19 +86,20 @@
     "url": "https://mcp.wheelstrategyoptions.com/readyz",
     "icon": "https://icons.duckduckgo.com/ip3/mcp.wheelstrategyoptions.com.ico",
     "slug": "mcp-server",
-    "status": "up",
+    "status": "down",
     "uptime": "99.97%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.93%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
     "time": 389,
-    "timeDay": 283,
-    "timeWeek": 395,
+    "timeDay": 284,
+    "timeWeek": 390,
     "timeMonth": 357,
     "timeYear": 389,
     "dailyMinutesDown": {
-      "2026-10-17": 37
+      "2026-10-17": 37,
+      "2026-12-21": 1
     }
   }
 ]
