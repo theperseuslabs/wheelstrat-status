@@ -44,19 +44,20 @@
     "url": "https://go.wheelstrategyoptions.com/wheelstrat/availableFilters",
     "icon": "https://icons.duckduckgo.com/ip3/go.wheelstrategyoptions.com.ico",
     "slug": "screener-api",
-    "status": "up",
+    "status": "down",
     "uptime": "99.97%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
     "time": 348,
-    "timeDay": 348,
-    "timeWeek": 282,
+    "timeDay": 343,
+    "timeWeek": 281,
     "timeMonth": 319,
     "timeYear": 348,
     "dailyMinutesDown": {
-      "2026-10-17": 41
+      "2026-10-17": 41,
+      "2026-12-29": 1
     }
   },
   {
@@ -64,19 +65,20 @@
     "url": "https://go.wheelstrategyoptions.com/wheelstrat/topStocksByIvr",
     "icon": "https://icons.duckduckgo.com/ip3/go.wheelstrategyoptions.com.ico",
     "slug": "options-data",
-    "status": "up",
+    "status": "down",
     "uptime": "99.97%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
     "time": 319,
-    "timeDay": 229,
-    "timeWeek": 211,
+    "timeDay": 226,
+    "timeWeek": 210,
     "timeMonth": 252,
     "timeYear": 319,
     "dailyMinutesDown": {
-      "2026-10-17": 40
+      "2026-10-17": 40,
+      "2026-12-29": 1
     }
   },
   {
